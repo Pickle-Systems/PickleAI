@@ -509,7 +509,6 @@ Planned and ongoing work includes:
 - [ ] Improved memory
 - [ ] More desktop actions
 - [ ] Improved automation
-- [ ] Custom PickleAI model
 - [ ] More portable distribution
 - [ ] More model options
 - [ ] More integrations
